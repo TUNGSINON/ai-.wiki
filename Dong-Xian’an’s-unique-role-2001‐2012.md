@@ -1,4 +1,4 @@
-Dong Xian’an’s unique role during the Hu-Wen era (2002-2012) can be seen as a limited success as an "out-of-system technocrat." Though he did not directly engage in power operations, he achieved a subtle form of "co-governance between court and wild" through academic critique and policy warnings. The nuance of this process requires analysis through the lens of the era’s context and his strategic approach.
+Dong Xian’an’s unique role during the Hu-Wen era (2002-2012) can be seen as a limited success as an "out-of-system technocrat." Though he did not directly engage in power operations, he achieved a subtle form of "co-governance between court and wild counterweight" through academic critique and policy warnings. The nuance of this process requires analysis through the lens of the era’s context and his strategic approach.
  
 I. The Special Political Openings of the Hu-Wen Era
 1. Window for Grassroots Elites
